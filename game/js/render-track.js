@@ -339,26 +339,26 @@ function drawShortcut(ctx, track) {
     }
   }
 
-  // Sign painted along the corridor, flipped so it never reads upside down.
-  const midX = (ax + bx) / 2;
-  const midY = (ay + by) / 2;
+  // Sign beside the corridor midpoint, flipped so it never reads upside down.
+  const midX = (ax + bx) / 2 - Math.sin(angle) * -82;
+  const midY = (ay + by) / 2 + Math.cos(angle) * -82;
   let textAngle = angle;
   if (Math.cos(textAngle) < 0) textAngle += Math.PI;
   ctx.translate(midX, midY);
   ctx.rotate(textAngle);
   ctx.fillStyle = 'rgba(20,24,32,.88)';
-  roundedRect(ctx, -150, -30, 300, 60, 14);
+  roundedRect(ctx, -118, -24, 236, 48, 12);
   ctx.fill();
   ctx.strokeStyle = '#ffd166';
   ctx.lineWidth = 3;
   ctx.stroke();
   ctx.fillStyle = '#fff';
-  ctx.font = 'bold 34px system-ui, sans-serif';
+  ctx.font = 'bold 27px system-ui, sans-serif';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
-  ctx.fillText('TINY ONLY', -18, 2);
+  ctx.fillText('TINY ONLY', -16, 2);
   ctx.fillStyle = '#ffd166';
-  ctx.fillText('>>>', 108, 2);
+  ctx.fillText('>>>', 84, 2);
   ctx.restore();
 }
 

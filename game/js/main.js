@@ -246,7 +246,7 @@ function poseCover() {
   const offsets = [280, 430, 580, 740, 900, 1060, 1220];
   const lats = [70, -75, 30, -60, 85, -20, 0];
   state.karts.slice(1).forEach((kart, i) => {
-    placeKart(kart, 170 + offsets[i], lats[i], L + 170 + offsets[i], 2);
+    placeKart(kart, 170 - offsets[i], lats[i], L + 170 - offsets[i], 2);
     if (i === 0 || i === 2) {
       kart.sizeKind = 'tiny';
       kart.scale = 0.52;
