@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+<title>BIG KART, TINY SHORTCUT — kart racer</title>
+  <style>
+    body {
+      margin: 0;
+      background: #0b2233;
+      display: grid;
+      place-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+    canvas {
+      width: min(100vw, 177.78vh);
+      aspect-ratio: 16 / 9;
+      display: block;
+      touch-action: manipulation;
+      background: #0b2233;
+    }
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="game" width="1280" height="720"
+    aria-label="BIG KART, TINY SHORTCUT. A kart racer with eight racers, three tracks, items, drift boosts, and grow or shrink size shifting. Controls: WASD or arrows drive, Shift or Space drift, E use item, M mute, P or Escape pause, R restart, Enter start."></canvas>
+  <div id="status" class="visually-hidden" aria-live="polite"></div>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
